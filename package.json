@@ -1,0 +1,11 @@
+{
+  "name": "wiki-prediction-gradient-sorter",
+  "version": "0.1.0",
+  "description": "Userscript that adds gradient sorting controls to Wikipedia election prediction tables.",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "check": "node --check wiki-prediction-gradient-sorter.user.js && node --check test/userscript.test.js",
+    "test": "node test/userscript.test.js"
+  }
+}
